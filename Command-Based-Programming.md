@@ -56,7 +56,7 @@ Multiple commands can run concurrently, as long as they do not require the same 
 
 Subsystems also can be associated with “default commands” that will be automatically scheduled when no other command is currently using the subsystem. This is useful for continuous “background” actions such as controlling the robot drive, or keeping an arm held at a setpoint.
 
-When a command is scheduled, its `initialize()` method is called once. Its `execute()` method is then called once per call to `CommandScheduler.run()`. A command is un-scheduled and has its `end(bool interrupted)` method called when either its `isFinished()` method returns true, or else it is interrupted (either by another command with which it shares a required subsystem, or by being canceled).
+When a command is scheduled, its `initialize()` method is called once. Its `execute()` method is then called once per call to `drivers->commandScheduler.run()`. A command is un-scheduled and has its `end(bool interrupted)` method called when either its `isFinished()` method returns true, or else it is interrupted (either by another command with which it shares a required subsystem, or by being canceled).
 
 ## Comprised Commands (a.k.a. Command Groups)
 
