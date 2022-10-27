@@ -1,5 +1,5 @@
 *Disclaimer: 
-The majority of content on this page is pulled almost verbatim from [WPILib documentation](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html), with light edits, and the examples reworked to correspond to their Taproot equivalents. Some content was also borrowed from the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework) for more the section on comprised commands.*
+The majority of content on this page is pulled almost verbatim from [WPILib documentation](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html), with light edits, and the examples reworked to correspond to their Taproot equivalents. Some content was also borrowed from the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework) for the section on comprised commands.*
 
 # What Is “Command-Based” Programming?
 
