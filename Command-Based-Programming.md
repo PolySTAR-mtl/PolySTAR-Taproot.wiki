@@ -38,7 +38,7 @@ if(rightSwitch.Get() == UP) {
 ```
 ***
 
-## Subsytems and Commands
+## Subsystems and Commands
 
 ![](https://docs.wpilib.org/en/stable/_images/subsystems-and-commands.drawio.svg)
 
