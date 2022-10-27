@@ -1,5 +1,5 @@
 *Disclaimer: 
-The majority of content on this page is pulled almost verbatim from [WPILib documentation](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html), with light edits, and the examples reworked to correspond to their Taproot equivalents. Some content was also borrowed from the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework) for more technical Taproot-specific details.*
+The majority of content on this page is pulled almost verbatim from [WPILib documentation](https://docs.wpilib.org/en/stable/docs/software/commandbased/what-is-command-based.html), with light edits, and the examples reworked to correspond to their Taproot equivalents. Some content was also borrowed from the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/Command-Subsystem-Framework) for more the section on comprised commands.*
 
 # What Is “Command-Based” Programming?
 
@@ -62,5 +62,4 @@ When a command is scheduled, its `initialize()` method is called once. Its `exec
 
 It is often desirable to build complex commands from simple pieces. This is achievable by composing commands into “comprised commands.” A comprised command is a command that contains multiple commands within it, which run either in parallel or in sequence.
 
-The `ComprisedCommand` is a layer built on top of the `Command` class. The key idea is that a
-comprised command is an encapsulation of multiple commands. Interacting with multiple commands can be done easily because each comprised command has access to its own unique command scheduler that it may use to add/remove instances of the commands that it uses.
+The `ComprisedCommand` is a layer built on top of the `Command` class. Interacting with multiple commands can be done easily because each comprised command has access to its own unique command scheduler that it may use to add/remove instances of the commands that it uses.
