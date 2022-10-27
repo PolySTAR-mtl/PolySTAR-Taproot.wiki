@@ -61,3 +61,6 @@ When a command is scheduled, its `initialize()` method is called once. Its `exec
 ## Comprised Commands (a.k.a. Command Groups)
 
 It is often desirable to build complex commands from simple pieces. This is achievable by composing commands into “comprised commands.” A comprised command is a command that contains multiple commands within it, which run either in parallel or in sequence.
+
+The `ComprisedCommand` is a layer built on top of the `Command` class. The key idea is that a
+comprised command is an encapsulation of multiple commands. Interacting with multiple commands can be done easily because each comprised command has access to its own unique command scheduler that it may use to add/remove instances of the commands that it uses.
