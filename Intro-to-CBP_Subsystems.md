@@ -41,7 +41,7 @@ private:
 
 ## Feeder subsystem example
 
-What might a functional subsystem look like in practice? Below is a simplified version of the code for the `Feeder` subsystem, which controls the robot's feeder motor:
+What might a functional subsystem look like in practice? Below is a simplified version of the code for the `feeder` subsystem, which controls the robot's feeder motor:
 
 ```C++
 #include "tap/control/subsystem.hpp"
