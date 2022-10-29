@@ -47,7 +47,6 @@ What might a functional subsystem look like in practice? Below is a simplified v
 #include "tap/control/subsystem.hpp"
 #include "modm/math/filter/pid.hpp"
 #include "tap/motor/dji_motor.hpp"
-#include "tap/util_macros.hpp"
 #include "feeder_constants.hpp"
 
 namespace control
