@@ -116,7 +116,7 @@ Notice that the subsystem hides the presence of the `feederMotor` from outside c
 
 ## Registering a subsystem
 
-Subsystems must be registered with the command scheduler before they can be utilized. For instance, if one were to create a turret subsystem (the constructor parameter `drivers()` is an example of [dependency injection](https://en.wikipedia.org/wiki/Dependency_injection)):
+Subsystems must be registered with the command scheduler before they can be utilized. For instance, if we were to create a turret subsystem (the constructor parameter `drivers()` is an example of [dependency injection](https://en.wikipedia.org/wiki/Dependency_injection)):
 ```C++
 TurretSubsystem theTurret(drivers());
 ```
