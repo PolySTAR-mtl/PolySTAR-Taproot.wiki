@@ -66,4 +66,4 @@ It is often desirable to build complex commands from simple pieces. This is achi
 
 The `ComprisedCommand` is a layer built on top of the `Command` class. Interacting with multiple commands can be done easily because each comprised command has access to its own unique command scheduler that it may use to add/remove instances of the commands that it uses.
 
-## ***Next Page: [Subsystems](./CBP-Subsystems.md)***
+## ***Next Page: [Subsystems](./Intro-to-CBP_Subsystems.md)***
