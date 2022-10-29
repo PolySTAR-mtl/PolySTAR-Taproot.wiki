@@ -112,7 +112,7 @@ private:
 };
 ```
 
-Notice that the subsystem hides the presence of the `feederMotor` from outside code (it is declared private), and instead publicly exposes a higher-level, descriptive robot method: `setDesiredOutput`. Note also that in this implementation, the subsystem uses a [PID controller](https://www.youtube.com/watch?v=UR0hOmjaHp0), and commands only set a *desired RPM* for the motor, rather than passing on signals directly to the motor. It is extremely important that “implementation details” such as the DJI motor be “hidden” in this manner; this ensures that code outside the subsystem will never cause the motor to be in an unexpected state. It also allows the user to change the implementation (for instance, a different type of controller could be implemented) without any of the code outside of the subsystem having to change with it.
+Notice that the subsystem hides the presence of the `feederMotor` from outside code (it is declared private), and instead publicly exposes a higher-level, descriptive robot method: `setDesiredOutput`. Note also that in this implementation, the subsystem uses a [PID controller](https://www.youtube.com/watch?v=UR0hOmjaHp0), and commands only set a *desired RPM* for the motor, rather than passing on signals directly to the motor. It is extremely important that “implementation details” such as the DJI motor and the PID controller to be “hidden” in this manner; this ensures that code outside the subsystem will never cause the motor or controller to be in an unexpected state. It also allows the user to change the implementation (for instance, a different type of controller could be implemented) without any of the code outside of the subsystem having to change with it.
 
 ## Registering a subsystem
 
