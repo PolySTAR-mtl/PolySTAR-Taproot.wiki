@@ -87,7 +87,7 @@ Next up, the remote safe-disconnect function. This function allows the command s
 /* safe disconnect function -------------------------------------------------*/
 RemoteSafeDisconnectFunction remoteSafeDisconnectFunction(drivers());
 ```
-Finally, we define the [command mappings](https://aruw.gitlab.io/controls/taproot/api/classtap_1_1control_1_1_command_mapping.html). These allow us to associate command to remote states (for example, a switch being in a certain position). In this case, the right switch is mapped to control the direction of the feeder based on its position, and flipping up the left switch sends a debug message over UART.
+Finally, we define the [command mappings](https://aruw.gitlab.io/controls/taproot/api/classtap_1_1control_1_1_command_mapping.html). These allow us to associate commands with remote states (for example, a switch being in a certain position). In this case, the right switch is mapped to control the direction of the feeder based on its position, and flipping up the left switch sends a debug message over UART.
 
 Command mappings take as parameters the command to be mapped, and the remote state to map it to.
 ```C++
