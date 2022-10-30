@@ -8,7 +8,6 @@ A good starting point for understanding the PolySTAR codebase is the robot contr
 Each type of robot (Sentry, Standard, and Hero) has its own control file, following the naming convention `ROBOTTYPE_control.cpp`. In this file, all the seperate components of command-based programming are assembled into a functional robot control system.
 
 In it, we :
-- Initialize the operator interface (the methods we use to read inputs from the remote)
 - Initialize and register subsystems
 - Initialize commands and associate them to the relevant subsystems
 - Initialize command mappings and associate remote states to their corresponding commands
