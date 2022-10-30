@@ -15,7 +15,7 @@ In it, we :
 
 While the source code contains one such file for each robot type, they are not all used at once. Include guards ensure that only the code for the desired robot gets compiled at build time.
 
-[Here is the full source code for a `standard_control.cpp` file](./Examples-standard-control-cpp.md). Below is a breakdown and analysis.
+[Here is the full source code for a `standard_control.cpp` file](./Examples-standard-control-cpp). Below is a breakdown and analysis.
 
 ***
 
