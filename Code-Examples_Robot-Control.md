@@ -10,6 +10,7 @@ Each type of robot (Sentry, Standard, and Hero) has its own control file, follow
 In it, we :
 - Initialize and register subsystems
 - Initialize commands and associate them to the relevant subsystems
+- Set default and starting commands
 - Initialize command mappings and associate remote states to their corresponding commands
 
 While the source code contains one such file for each robot type, they are not all used at once. Include guards ensure that only the code for the desired robot gets compiled at build time.
