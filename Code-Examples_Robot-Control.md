@@ -72,7 +72,7 @@ chassis::ChassisSubsystem theChassis(drivers());
 turret::TurretSubsystem theTurret(drivers());
 feeder::FeederSubsystem theFeeder(drivers());
 ```
-We then define the commands we will be using. Notice that each command takes as a parameter the subsystem it uses.
+We then define the commands we will be using. Notice that each command takes as a parameter the subsystem it controls.
 ```C++
 /* define commands ----------------------------------------------------------*/
 chassis::ChassisDriveCommand chassisDrive(&theChassis, drivers());
