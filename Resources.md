@@ -12,3 +12,8 @@ Below are a list of resources for when developping with the Taproot library.
 - [Taproot Drivers architecture](https://gitlab.com/aruw/controls/taproot/-/wikis/Drivers-Architecture)
 - [ARUW Codebase](https://gitlab.com/aruw/controls)
 - [TAMU Codebase](https://github.com/TAMU-Robomasters/aimbots-dev)
+- Chassis resources :
+  - [How a mecanum drive works](https://seamonsters-2605.github.io/archive/mecanum/)
+  - [Programming Tutorial - Mecanum Drivetrain](https://gm0.org/en/latest/docs/software/tutorials/mecanum-drive.html)
+  - [Mecanum Wheels](https://github.com/FTC7393/EVLib/wiki/Mecanum-Wheels)
+  - [Drivetrains](https://wiki.purduesigbots.com/hardware/vex-drivetrains)
