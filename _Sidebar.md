@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Resources](./Resources)
   * [Introduction to Command Based Programming](./Intro-to-CBP)
     * [What is command based programming?](./Intro-to-CBP_Overview)
     * [Subsystems](./Intro-to-CBP_Subsystems)
