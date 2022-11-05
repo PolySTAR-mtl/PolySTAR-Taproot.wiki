@@ -32,7 +32,7 @@ public:
     void execute() override;
 
     /**
-     * Will be called once when IsFinished() returns true or the command is manually ended
+     * Will be called once when IsFinished() returns true or the command is interrupted
      */
     void end(bool) override;
 
