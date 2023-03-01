@@ -50,7 +50,7 @@ _Disclaimer: The majority of content on this page is pulled almost verbatim from
 ![](https://media.discordapp.net/attachments/1080605364036309032/1080609956635627600/image.png?width=2473&height=1325) 
 6. Set the IP address of your computer to "192.168.1.2". To do this, while in the "Ethernet settings" page (see previous instruction), click on "Edit" in the IP section. 
 ![](https://media.discordapp.net/attachments/1080605364036309032/1080610815406776440/image.png?width=2473&height=1325)
-Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" and the Subnet mask to "255.255.255.0" (as shown below). 
+Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" and the Subnet mask to "255.255.255.0"(as shown below). 
 ![](https://media.discordapp.net/attachments/1080605364036309032/1080611197113614357/image.png?width=565&height=1324)
 
 7. Turn off your firewall. Click the Windows button then type in "Windows Defender Firewall" and hit enter. From this page, select "Turn Windows Defender Firewall on or off."
