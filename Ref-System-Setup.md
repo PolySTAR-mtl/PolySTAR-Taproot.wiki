@@ -2,6 +2,6 @@
 
 ...
 
-- [Server](./Ref System Setup_Server)
-- [Client](./Ref System Setup_Client)
-- [Troubleshooting](./Ref System Setup_Troubleshooting)
+- [Server](./Ref-System-Setup_Server)
+- [Client](./Ref-System-Setup_Client)
+- [Troubleshooting](./Ref-System-Setup_Troubleshooting)
