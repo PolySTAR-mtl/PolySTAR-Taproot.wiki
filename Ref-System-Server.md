@@ -62,4 +62,4 @@ Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" a
     
 10.  You may now start the [RoboMaster client](https://www.robomaster.com/en-US/products/components/detail/3788) and log into the server on any computer connected through ethernet or Wi-Fi to the router (including the computer running the server).
     
-11.  Refer to the referee system documentation for how to connect a robot to the server. With server configured correctly, the client should automatically accept robots when they are connected to the router.
+11.  Refer to the [referee system documentation v1.3](https://rm-static.djicdn.com/tem/17348/RoboMaster%20Referee%20System%20User%20Manual%20V1.3.pdf)(you can find the latest referee system user manual [here](https://www.robomaster.com/en-US/products/components/referee)) for how to connect a robot to the server. With server configured correctly, the client should automatically accept robots when they are connected to the router.
