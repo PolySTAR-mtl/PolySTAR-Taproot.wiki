@@ -2,6 +2,10 @@
 
 _Disclaimer: The majority of content on this page is pulled almost verbatim from  the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/RoboMaster-Server-Setup), with light edits._
 
+## Introduction
+
+This document serves as a guide on how to set up the RoboMaster server. The server may be used to simulate robot matches in an environment similar to the real thing. Also the server is necessary for testing the Referee Serial GUI protocol.These instructions are only applicable if you are running the RoboMaster server on a Windows 10 or Windows 11 machine.
+
 ## Setting up the server
 
 
