@@ -6,6 +6,9 @@
     * [Commands](./Intro-to-CBP_Commands)
   * [Code example breakdowns](./Code-Examples)
     * [`standard_control.cpp`](./Code-Examples_Robot-Control)
+  * [Referee System Setup](./Ref-System-Setup)
+    * [Server](./Ref-System-Setup_Server)
+    * [Client](./Ref-System-Setup_Client)
   * [Resources](./Resources)
 
 
