@@ -1,6 +1,6 @@
-# Referee System Client Setup
-
 _Disclaimer: The majority of content on this page is pulled almost verbatim from  the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/RoboMaster-Client-Setup), with light edits._
+
+# RoboMaster Client Setup
 
 ## Introduction
 A guide on how to setup the RoboMaster Client. This is a piece of software distributed by RoboMaster
@@ -9,6 +9,7 @@ We highly recommend having the [RoboMaster Referee System User Manual](https://r
 guide. It is the original source of a lot of the information for Referee Client setup. This guide
 fills in some knowledge gaps and helps with more specific details of the setup.
 
+***
 ## Installation Steps
 
 1. Download the latest version of the RoboMaster Client (the 2023 version may be found [here](https://www.robomaster.com/en-US/products/components/detail/3788), but make sure you have the latest version).
@@ -17,6 +18,7 @@ fills in some knowledge gaps and helps with more specific details of the setup.
 
 The hard part is getting it linked with a server and robot properly.
 
+***
 ## Driving a Robot Using the Client
 
 ### Prerequisites
@@ -73,7 +75,8 @@ break...)
 Once you've finished following the Referee System User Manual and connected successfully you should
 be able to send keyboard input to your robot and see the VTM video feed through the client!
 
-### Troubleshooting
+***
+## Troubleshooting
 
 Grey screen even though client HUD indicates VTM is connected? Give it a minute. Still not
 connected? Many issues are solved by turning VTM receiver and transmitter on and off again.
