@@ -1,13 +1,13 @@
-# Referee System Server Setup
-
 _Disclaimer: The majority of content on this page is pulled almost verbatim from  the [Taproot Wiki](https://gitlab.com/aruw/controls/taproot/-/wikis/RoboMaster-Server-Setup), with light edits._
+
+# RoboMaster Server Setup
 
 ## Introduction
 
 This document serves as a guide on how to set up the RoboMaster server. The server may be used to simulate robot matches in an environment similar to the real thing. Also the server is necessary for testing the Referee Serial GUI protocol.These instructions are only applicable if you are running the RoboMaster server on a Windows 10 or Windows 11 machine.
 
+***
 ## Setting up the server
-
 
 1.  You need a router in order to run the server. We use a NetGear router (located in a cardboard box with a label written on it in the CV cabinet). The router should be pre-configured with the proper network settings necessary for the server to run properly. Plug the router into a wall outlet and turn it on.
 2. Download and set up MySQL.
@@ -21,7 +21,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
 	![image](https://user-images.githubusercontent.com/113393447/222555595-99c2499c-51c0-4cfa-8e7d-12ed732b5e65.png)
 	-   In the newly created `mysql.ini`, add the following:
     
-    ```
+    `
     [mysql]
     
     default-character-set=utf8
@@ -39,7 +39,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
     character-set-server=utf8
     
     default-storage-engine=INNODB
-    ```
+    `
     
 	-   Open command prompt and enter the following command: `mysqld --initialize-insecure --user=mysql`
     
@@ -69,6 +69,7 @@ Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" a
 11.  Refer to the [referee system documentation v1.3](https://rm-static.djicdn.com/tem/17348/RoboMaster%20Referee%20System%20User%20Manual%20V1.3.pdf) 
  (you can find the latest referee system user manual in the *Document Download* section [here](https://www.robomaster.com/en-US/products/components/referee)) for how to connect a robot to the server. With server configured correctly, the client should automatically accept robots when they are connected to the router.
 
+***
 ## Troubleshooting 
 
 If you run into the following issue when attempting to connect your a robot to the server, try turning off your firewall and restarting your computer with firewalls turned off.
