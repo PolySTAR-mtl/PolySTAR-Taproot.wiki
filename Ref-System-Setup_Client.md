@@ -76,7 +76,7 @@ Once you've finished following the Referee System User Manual and connected succ
 be able to send keyboard input to your robot and see the VTM video feed through the client!
 
 ***
-## Troubleshooting
+### Troubleshooting
 
 Grey screen even though client HUD indicates VTM is connected? Give it a minute. Still not
 connected? Many issues are solved by turning VTM receiver and transmitter on and off again.
