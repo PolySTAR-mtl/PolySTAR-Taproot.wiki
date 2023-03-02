@@ -54,7 +54,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
 ![image](https://user-images.githubusercontent.com/113393447/222555709-9db30e72-eea8-4c81-bef1-9bdf202639f4.png)
 6. Set the IP address of your computer to "192.168.1.2". To do this, while in the "Ethernet settings" page (see previous instruction), click on "Edit" in the IP section. 
 ![image](https://user-images.githubusercontent.com/113393447/222555774-6151753d-66e9-4527-8c3a-159990ee90fd.png)
-Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" and the Subnet mask to "255.255.255.0" (as shown below). 
+Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" and the Subnet mask to "255.255.255.0". 
 ![image](https://user-images.githubusercontent.com/113393447/222555880-16dbf34d-edd0-4b17-8bf2-0c27677b93f0.png)
 
 7. Turn off your firewall. Click the Windows button then type in "Windows Defender Firewall" and hit enter. From this page, select "Turn Windows Defender Firewall on or off."
