@@ -68,3 +68,8 @@ Change IP assignement to "Manual" and then set the IP address to "192.168.1.2" a
     
 11.  Refer to the [referee system documentation v1.3](https://rm-static.djicdn.com/tem/17348/RoboMaster%20Referee%20System%20User%20Manual%20V1.3.pdf) 
  (you can find the latest referee system user manual [here](https://www.robomaster.com/en-US/products/components/referee)) for how to connect a robot to the server. With server configured correctly, the client should automatically accept robots when they are connected to the router.
+
+## Troubleshooting 
+
+If you run into the following issue when attempting to connect your a robot to the server, try turning off your firewall and restarting your computer with firewalls turned off.
+![image](https://user-images.githubusercontent.com/113393447/222553113-573ed78c-b233-4e8f-9e44-98e75a9cf908.png)
