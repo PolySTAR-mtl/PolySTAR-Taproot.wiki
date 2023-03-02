@@ -21,7 +21,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
 	![image](https://user-images.githubusercontent.com/113393447/222555595-99c2499c-51c0-4cfa-8e7d-12ed732b5e65.png)
 	-   In the newly created `mysql.ini`, add the following:
     
-    `
+    ```
     [mysql]
     
     default-character-set=utf8
@@ -39,7 +39,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
     character-set-server=utf8
     
     default-storage-engine=INNODB
-    `
+    ```
     
 	-   Open command prompt and enter the following command: `mysqld --initialize-insecure --user=mysql`
     
