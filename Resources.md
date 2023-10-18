@@ -21,7 +21,7 @@ Below are a list of resources for when developping with the Taproot library.
 - IMUs :
   - [Introduction to IMUs](https://www.youtube.com/watch?v=LjeFZetmfYc)
   - [How they actually measure](https://www.youtube.com/watch?v=KuekQ-m9xpw)
-  - [How to combine sensors to get better data](https://www.youtube.com/watch?v=6qV3YjFppuc&list=PLn8PRpmsu08ryYoBpEKzoMOveSTyS-h4a&index=1) (Playlist, watch videos 1 and 2): 
+  - [How to combine sensors to get better data](https://www.youtube.com/watch?v=6qV3YjFppuc&list=PLn8PRpmsu08ryYoBpEKzoMOveSTyS-h4a&index=1) (Playlist, watch videos 1 and 2)
 
 - Chassis resources :
   - [How a mecanum drive works](https://seamonsters-2605.github.io/archive/mecanum/)
