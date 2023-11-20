@@ -8,7 +8,7 @@ Similarly to subsystems, the recommended method for most users to create a comma
 ```C++
 #include "tap/control/command.hpp"
 
-class MySubsystem : public tap::control::Subsystem
+class MyCommand: public tap::control::Command
 {
 public:
 
