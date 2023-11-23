@@ -40,7 +40,7 @@ public:
      * Called periodically whenever the CommandScheduler runs. If it returns true, the end() method is called and the
      * command is removed from the CommandScheduler.
      */
-    void isFinished() const override;
+    bool isFinished() const override;
 
 };
 ```
