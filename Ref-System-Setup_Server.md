@@ -19,7 +19,7 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
     
 	-   In the directory that contains the `bin` directory, add a `data` directory and add `mysql.ini`.
 	![image](https://user-images.githubusercontent.com/113393447/222555595-99c2499c-51c0-4cfa-8e7d-12ed732b5e65.png)
-	-   In the newly created `mysql.ini`, add the following:
+	-   In the newly created `mysql.ini`, add the following (make sure to change basedir and datadir using your own paths):
     
     ```
     [mysql]
@@ -41,9 +41,9 @@ This document serves as a guide on how to set up the RoboMaster server. The serv
     default-storage-engine=INNODB
     ```
     
-	-   Open command prompt and enter the following command: `mysqld --initialize-insecure --user=mysql`
+	-   Open command prompt as an administrator and navigate to your bin directory. Make sure it contains mysqld.exe and enter the following command: `mysqld --initialize-insecure --user=mysql`
     
-	-   Enter `mysqld install` in command prompt.
+	-   Enter `mysqld --install MySQL` in command prompt.
     
 	-   To start the SQL service, in command prompt type `net start mysql`.
     
