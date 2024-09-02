@@ -9,7 +9,7 @@ This section of the Wiki is dedicated to the feeder
 # Files
 - [DoubleFeederAutoFeedTestCommand](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/DoubleFeederAutoFeedTestCommand)
 - [DoubleFeederAutoFeed](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/DoubleFeederAutoFeedCommand)
-- [DoubleFeederSubsystem]()
+- [DoubleFeederSubsystem](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/DoubleFeederSubsystem)
 - [FeederAutoFeedCommand]()
 - [FeederAutoFeedTestCommand]()
 - FeederFeedCommand()
