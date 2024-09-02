@@ -45,7 +45,7 @@ Public Methods:
 `isFinished()`: Returns a boolean indicating if the test is complete.
 Private Attributes:
 
-`feeder`: Stores a pointer to the double feeder subsystem.
+`feeder`: Stores a pointer to the double feeder subsystem.\
 `drivers`: Stores a pointer to the drivers used.
 ## Class Implementation
 Below is an excerpt from the source file (double_feeder_auto_feed_test_command.cpp) showing the implementation of the methods:
