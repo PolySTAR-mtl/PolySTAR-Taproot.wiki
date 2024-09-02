@@ -10,7 +10,7 @@ This section of the Wiki is dedicated to the feeder
 - DoubleFeederAutoFeedTestCommand
 - DoubleFeederAutoFeed
 - DoubleFeederSubsystem
-- FeederAutoFeedCommand
+- [FeederAutoFeedCommand](https://github.com/PolySTAR-mtl/PolySTAR-Taproot/wiki/DoubleFeederAutoFeedCommand)
 - FeederAutoFeedTestCommand
 - FeederFeedCommand
 - FeederMoveCommand
