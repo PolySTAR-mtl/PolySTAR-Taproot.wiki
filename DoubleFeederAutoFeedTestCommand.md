@@ -1,8 +1,8 @@
 # DoubleFeederAutoFeedTestCommand
-The DoubleFeederAutoFeedTestCommand class inherits from tap::control::Command and is used to test the automatic feeding operation of a double feeder system. This class uses a double feeder subsystem (DoubleFeederSubsystem) and drivers (drivers) to control and test the automatic feeding behavior.
+The DoubleFeederAutoFeedTestCommand class inherits from `tap::control::Command` and is used to test the automatic feeding operation of a double feeder system. This class uses a double feeder subsystem (DoubleFeederSubsystem) and drivers (drivers) to test the computer vision's behaviour outside of a match.
 
 Class Declaration
-Below is an excerpt from the header file (double_feeder_auto_feed_test_command.hpp) showing the class declaration:
+Below is an excerpt from the header file (`double_feeder_auto_feed_test_command.hpp`) showing the class declaration:
 
 ```cpp
 namespace control
@@ -88,6 +88,3 @@ bool DoubleAutoFeedTestCommand::isFinished()
 `execute()`: Contains the main logic to perform the auto-feed test using the drivers (drivers) and the double feeder subsystem.
 
 `isFinished()`: Checks if the test is complete. In this excerpt, the method always returns false, meaning the test continues to execute.
-
-## Conclusion
-The `DoubleFeederAutoFeedTestCommand` class is designed to test the automatic feeding process of a double feeder system. It extends the `tap::control::Command` class, leveraging the double feeder subsystem and drivers to simulate and verify the behavior of the automatic feeding process.
