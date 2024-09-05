@@ -31,7 +31,7 @@ private:
 } // namespace feeder
 } // namespace control
 ```
-Analysis
+Analysis /
 **Inheritance:** DoubleAutoFeedTestCommand inherits from tap::control::Command, indicating that it is a command that can be used within the control system to perform tests on the feeder subsystem.
 
 **Constructor:** The constructor takes two parameters:
